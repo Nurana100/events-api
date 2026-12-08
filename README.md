@@ -1,6 +1,6 @@
 # Events API
 
-A simple REST API for event registration, built with Python, FastAPI and SQLite.
+REST API for managing events and attendee registrations. Built with Python, FastAPI and SQLite. It enforces event capacity, prevents duplicate registrations, and stays correct under concurrent requests.
 
 ## Run
 
