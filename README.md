@@ -12,6 +12,7 @@ uvicorn main:app --reload
 ```
 
 The API runs at http://127.0.0.1:8000. The database file `events.db` is created automatically.
+Interactive API docs are available at http://127.0.0.1:8000/docs.
 
 ## Endpoints
 
